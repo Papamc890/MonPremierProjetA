@@ -1,0 +1,44 @@
+.btn-container{
+    display: flex;
+    justify-content: space-around;
+}
+.btn-left, .btn-right, .btn-center{
+    background-color: yellowgreen;
+    border: none;
+    padding: 10px 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 1.0s;
+}
+.btn-left:hover{
+    background-color: green;
+    color: white;
+}
+.btn-right{
+background-color: red;
+color: white;
+transition: 1.0s;
+}
+.btn-right:hover{
+    background-color: darkred;
+    
+}
+.container-box{
+    width: 40%;
+    height: 200px;
+    margin: auto;
+    background-color: rgb(215, 225, 104);
+}
+h1{
+    text-align: center;
+    padding-top: 70px;
+    font-size: 5rem;
+}
+.btn-center{
+    background-color: yellow;
+    transition: 1.0s;
+}
+.btn-center:hover{
+  background-color: rgb(155,155,8); 
+  color: white; 
+}
